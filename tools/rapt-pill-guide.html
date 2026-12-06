@@ -108,7 +108,7 @@
     <g>
       <rect x="6" y="20" width="206" height="150" rx="8" fill="var(--tile)" stroke="var(--accent)" stroke-width="1.5"/>
       <rect x="6" y="20" width="206" height="26" rx="8" fill="var(--accent)"/>
-      <text x="109" y="38" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--page)">① 釀前一週</text>
+      <text x="109" y="38" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--page)">1 釀前一週</text>
       <text x="18" y="66" font-size="11.5" fill="var(--ink2)">· 消毒液裡做水校正</text>
       <text x="18" y="86" font-size="11.5" fill="var(--ink2)">· 已知比重校正(≥1.020)</text>
       <text x="18" y="106" font-size="11.5" fill="var(--ink2)">· Pill 連上 Wi-Fi</text>
@@ -119,7 +119,7 @@
     <g>
       <rect x="240" y="20" width="206" height="150" rx="8" fill="var(--tile)" stroke="var(--accent)" stroke-width="1.5"/>
       <rect x="240" y="20" width="206" height="26" rx="8" fill="var(--accent)"/>
-      <text x="343" y="38" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--page)">② 開釀日</text>
+      <text x="343" y="38" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--page)">2 開釀日</text>
       <text x="252" y="68" font-size="11.5" fill="var(--ink2)">· rapt-brewday.sh start 0012</text>
       <text x="264" y="86" font-size="10.5" fill="var(--muted)">↑ 設批次 + 啟動 + 開公網</text>
       <text x="252" y="108" font-size="11.5" fill="var(--ink2)">· 把它印的網址貼到 RAPT</text>
@@ -130,7 +130,7 @@
     <g>
       <rect x="474" y="20" width="206" height="150" rx="8" fill="var(--tile)" stroke="var(--accent)" stroke-width="3"/>
       <rect x="474" y="20" width="206" height="26" rx="8" fill="var(--accent)"/>
-      <text x="577" y="38" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--page)">③ 發酵中</text>
+      <text x="577" y="38" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--page)">3 發酵中</text>
       <text x="486" y="66" font-size="11.5" fill="var(--ink2)">· 手機開曲線圖</text>
       <text x="486" y="86" font-size="11.5" fill="var(--ink2)">· DH1 方塊亮 ★ → 投酒花</text>
       <text x="486" y="106" font-size="11.5" fill="var(--ink2)">· 兩次讀數差 ≤0.001 → 綠燈</text>
@@ -141,7 +141,7 @@
     <g>
       <rect x="708" y="20" width="206" height="150" rx="8" fill="var(--tile)" stroke="var(--accent)" stroke-width="1.5"/>
       <rect x="708" y="20" width="206" height="26" rx="8" fill="var(--accent)"/>
-      <text x="811" y="38" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--page)">④ 轉桶之後</text>
+      <text x="811" y="38" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--page)">4 轉桶之後</text>
       <text x="720" y="68" font-size="11.5" fill="var(--ink2)">· rapt-brewday.sh stop</text>
       <text x="732" y="86" font-size="10.5" fill="var(--muted)">↑ 關公網 + 停服務</text>
       <text x="720" y="106" font-size="11.5" fill="var(--ink2)">· Pill 取出、洗淨、充電</text>
@@ -150,7 +150,7 @@
     </g>
   </g>
 </svg>
-<div class="cap">[Fig 02 - 四個階段。只有②和④要碰 white-piz,③全程在手機上看]</div>
+<div class="cap">[Fig 02 - 四個階段。只有 2 和 4 要碰 white-piz,3 全程在手機上看]</div>
 </div>
 
 <h2>表 1 · 照做就好</h2>
@@ -193,7 +193,7 @@
   <tr><td>簽章 header</td><td><code>X-Rapt-Signature</code>(64 字 hex)· <code>X-Rapt-Timestamp</code>(毫秒)· <code>X-Rapt-Hook-Id</code> · <code>User-Agent: RAPT-Integrations/1.0</code>。目前<b>不驗簽</b>,密徑就是鎖</td></tr>
   <tr><td>校正紀錄</td><td><b>2026-11-10</b>:Water Calibration(水)+ Enter Known Gravity <b>1.042</b>。下次校正或開殼後要更新這一列</td></tr>
   <tr><td><b class="warn">Pill vs 比重計<br>(固定偏差)</b></td><td>#0012 實測兩點:入桶當下 比重計 <b>1.068</b> / Pill <b>1.0814</b>(+13.4 點);Day 1 比重計 <b>1.051</b> / Pill <b>1.0651</b>(+13.8 點)。<b>兩點幾乎相同 → 這支是固定偏差約 +13.5 點,不是比例性誤差。</b><br>固定偏差有個好處:<b>只要一個已知點就能校準</b>,不必兩點。換算時直接減 13.5 點;真實窗口 1.039-1.029 = Pill 讀數 1.053-1.043。<br><b class="warn">⚠️ 第一次量到 1.056 是未除氣的,作廢</b> —— 除氣後是 1.050,差 <b>6 點</b>。發酵中的樣本不除氣,比重必然偏高;判斷標準不是「水裡有沒有泡」,是<b>浮筒上有沒有黏氣泡</b>。</td></tr>
-  <tr><td><b>★ 原位校正<br>(建議做法)</b></td><td><b>用桶內的酒校,不要用糖水。</b>真實環境一次吸收掉感測器誤差、酒液表面張力、桶內姿態 —— 這些整批都存在;糖水校正吸收不到。<br><b class="warn">時機:轉桶那一刻,不要在批次進行中校。</b>兩個理由,第二個更重要:<br>① 太早做會把 krausen、CO₂ 氣泡、酒花渣這些<b>會變的東西</b>烙進校正裡,之後讀數會偏低 → 誤判已經到底。<br>② <b>中途校正會在曲線上留一個階梯</b>,之後看圖的人分不清那是發酵還是換了尺。<b>一批用同一把尺到底,趨勢才讀得出來。</b>(2026-11-12 Tommy 定)<br>轉桶時最後一個曲線點已經記完,這時用桶裡的酒做原位校正,曲線不斷、校正又是真實環境,兩個好處都拿到。<br>順序:① 從桶底龍頭取樣(放掉第一段)→ ② <b>除氣</b> → ③ 讀數＋樣本溫度 → ④ 做溫度修正(浮筒校正溫度多為 20°C)→ ⑤ 立刻在 App <b>Enter Known Gravity</b> 輸入修正後的值。<br><b class="warn">校正、紀錄、判斷一律用除氣後的讀值。</b>理由:除氣後才是真實比重 —— 紀錄、FG、ABV、配方門檻全是這個基準;而帶氣的偏差<b>會隨發酵階段變</b>(氣多→氣少),校到移動的目標,下批還要重校。帶氣讀數只有一個用途:跟除氣後的相減,算出那次樣本的氣泡影響(#0012 是 6 點)。<br>注意<b>除氣只對量筒裡的樣本有效,Pill 還泡在帶氣的酒裡</b> —— 這就是兩個讀數會差這麼多的成因之一。要知道 Pill 身上有沒有附著氣泡,免費的驗法是<b>搖桶</b>(反正每天要搖):搖前記下讀數,搖後等兩筆再看 —— 往下跳且不回來,就是氣泡本來撐著它。<br><b>校正前先把當下的偏差記在 .ods</b>:那個已知點是取代還是追加在舊點之上,官方文件沒寫,記下來才還原得回去。</td></tr>
+  <tr><td><b>★ 原位校正<br>(建議做法)</b></td><td><b>用桶內的酒校,不要用糖水。</b>真實環境一次吸收掉感測器誤差、酒液表面張力、桶內姿態 —— 這些整批都存在;糖水校正吸收不到。<br><b class="warn">時機:轉桶那一刻,不要在批次進行中校。</b>兩個理由,第二個更重要:<br>(1) 太早做會把 krausen、CO₂ 氣泡、酒花渣這些<b>會變的東西</b>烙進校正裡,之後讀數會偏低 → 誤判已經到底。<br>(2) <b>中途校正會在曲線上留一個階梯</b>,之後看圖的人分不清那是發酵還是換了尺。<b>一批用同一把尺到底,趨勢才讀得出來。</b>(2026-11-12 Tommy 定)<br>轉桶時最後一個曲線點已經記完,這時用桶裡的酒做原位校正,曲線不斷、校正又是真實環境,兩個好處都拿到。<br>順序:(1) 從桶底龍頭取樣(放掉第一段)→ (2) <b>除氣</b> → (3) 讀數＋樣本溫度 → (4) 做溫度修正(浮筒校正溫度多為 20°C)→ (5) 立刻在 App <b>Enter Known Gravity</b> 輸入修正後的值。<br><b class="warn">校正、紀錄、判斷一律用除氣後的讀值。</b>理由:除氣後才是真實比重 —— 紀錄、FG、ABV、配方門檻全是這個基準;而帶氣的偏差<b>會隨發酵階段變</b>(氣多→氣少),校到移動的目標,下批還要重校。帶氣讀數只有一個用途:跟除氣後的相減,算出那次樣本的氣泡影響(#0012 是 6 點)。<br>注意<b>除氣只對量筒裡的樣本有效,Pill 還泡在帶氣的酒裡</b> —— 這就是兩個讀數會差這麼多的成因之一。要知道 Pill 身上有沒有附著氣泡,免費的驗法是<b>搖桶</b>(反正每天要搖):搖前記下讀數,搖後等兩筆再看 —— 往下跳且不回來,就是氣泡本來撐著它。<br><b>校正前先把當下的偏差記在 .ods</b>:那個已知點是取代還是追加在舊點之上,官方文件沒寫,記下來才還原得回去。</td></tr>
 
   <tr><td>溫度偏差</td><td>2026-11-10 校正時 Pill 比溫度計<b>高約 1.7°C</b>,但那是<b>剛充完電、剛校正完</b>的讀數,電池餘熱還沒散,<b>不能當成真正的偏差</b>。App 裡<b>沒有溫度校正</b>這個選項。要知道真偏差,得泡在液體裡、不插電、靜置一小時以上再跟溫度計對讀 —— <b>還沒做</b></td></tr>
   <tr><td>省電姿勢</td><td><b>平放 = Deep Sleep</b>(不醒、不回報),立起來或晃動自動喚醒。平常收納就平放</td></tr>
@@ -203,10 +203,10 @@
 <h2>RAPT 自己的警報(DH1 提醒)</h2>
 <div class="why" style="font-size:12.5px">
 比重到站的提醒<b>不必自己寫</b>,但官方文件把這段寫得很薄,以下是 <b>2026-11-10 實測</b>出來的:<br>
-<b>① 在手機 RAPT Brew App 裡建,不在 brew.rapt.io 網頁</b> —— 文件原文「you can create a custom Pill Hydrometer Automation in the <b>RAPT Brew App</b>」。網頁上找不到這個表單,先前照網頁找是白費工。<br>
-<b>② 建立 ≠ 執行。</b>文件原文「Once the Automation has been created, it can be <b>sent</b> directly to any Pills registered to your RAPT Brew App」、「Automations can also be <b>started</b> from the device page」。只建不送,它只是躺在清單裡的模板,不會響。<br>
-<b>③ 警報是用 Email 來的,不是推播。</b>實測觸發後收到的是 Email;推播始終沒出現,原因未查明(文件只寫「enable notifications for the RAPT Brew App on your mobile device」,新版入口在哪沒寫,舊版 app.rapt.io 的 <code>Enable Mobile App (Push) Notifications</code> 開關不適用)。<b>把 RAPT 的寄件地址設成 iPhone VIP</b>,凌晨那封才會跳通知。<br>
-<b>④ 驗證方法:把門檻暫時設成現在一定成立的值</b>(例如比重 1.081 時設 Less Than 1.090),等一次遙測看會不會響,響了再改回真正的門檻。別用推理驗證。<br>
+<b>(1) 在手機 RAPT Brew App 裡建,不在 brew.rapt.io 網頁</b> —— 文件原文「you can create a custom Pill Hydrometer Automation in the <b>RAPT Brew App</b>」。網頁上找不到這個表單,先前照網頁找是白費工。<br>
+<b>(2) 建立 ≠ 執行。</b>文件原文「Once the Automation has been created, it can be <b>sent</b> directly to any Pills registered to your RAPT Brew App」、「Automations can also be <b>started</b> from the device page」。只建不送,它只是躺在清單裡的模板,不會響。<br>
+<b>(3) 警報是用 Email 來的,不是推播。</b>實測觸發後收到的是 Email;推播始終沒出現,原因未查明(文件只寫「enable notifications for the RAPT Brew App on your mobile device」,新版入口在哪沒寫,舊版 app.rapt.io 的 <code>Enable Mobile App (Push) Notifications</code> 開關不適用)。<b>把 RAPT 的寄件地址設成 iPhone VIP</b>,凌晨那封才會跳通知。<br>
+<b>(4) 驗證方法:把門檻暫時設成現在一定成立的值</b>(例如比重 1.081 時設 Less Than 1.090),等一次遙測看會不會響,響了再改回真正的門檻。別用推理驗證。<br>
 設定內容:類型 <b>Gravity Reached</b>、運算子 <b>Less Than</b>、值 = <b>Pill 基準的取樣門檻</b>(#0012 用 1.047),外加一句 Alert Message。溫度護欄另設 <b>Less Than</b>(冰浴過頭)與 <b>Greater Than</b>(冷卻失效)兩條。<br>
 <b class="warn">RAPT 做不到的兩件事</b>:<b>電量過低</b>與<b>Pill 停止回報</b>(觸發條件只有比重、比重速率、溫度三種)。後者才是真正會害你錯過窗口的失效模式 —— Pill 一斷線,RAPT 不會通知你它斷了,那要靠 white-piz 這邊補。<br>
 <b>警報值怎麼換算</b>:先用兩個時點的比重計讀數判斷偏差的性質 —— 兩次偏差<b>相同</b>就是固定偏差(#0012 是 +13.5 點),直接加減即可;兩次偏差<b>不同</b>才是比例性誤差,那就取兩種模型重疊區的<b>早側</b>。門檻一律取早側:早響無所謂,晚響才是災難。<br><b class="warn">校正前的教訓</b>:#0012 第一次把偏差判成比例性的,是因為拿了一筆<b>未除氣</b>的比重計讀數去比。偏差的性質由比重計的品質決定 —— 取樣沒除氣,後面整條推論都會錯。

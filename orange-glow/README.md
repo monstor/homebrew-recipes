@@ -14,7 +14,7 @@
 | ABV | ~6.6-7.5% |
 | IBU | ~25-30 |
 | EBC | 14-16(橘金) |
-| 麥芽 | **整公斤**:**Maris Otter 2**(2026-10-22 由 Golden Promise 改)+ Munich 1 + 小麥 1 + 燕麥麥芽 0.5(1kg 包分兩批)= 4.5kg |
+| 麥芽 | **整公斤**:**Maris Otter 2**(2026-10-22 由 Golden Promise 改)+ Munich 1 + 小麥 1 + 壓片燕麥 0.5= 4.5kg |
 | 酒花 | **230g**(2026-11-05 定案):Citra 84 / Mosaic 56 / **Nectaron 56(新,取代 Galaxy)** / Amarillo 28 / Magnum 6 · Whirlpool 84 + DH1 56 + DH2 84 散投。**本批只試 Nectaron 一支新酒花**,Superdelic 留下一批 |
 | 酵母 | **Pomona 1 包**(一律單包)→ 高壓純氧直投;發酵快 → 投後 12h 起量 |
 | 可發酵糖 | 無(不加 DME/Maltodextrin) |
@@ -203,7 +203,7 @@
   - ⚠️ **VC 必須配 KMS，不可單用**——抗壞血酸抓氧會產生 H₂O₂，遇酒中微量鐵/銅走 Fenton 反應生成羥自由基，**比不加更糟**。KMS 負責收掉 H₂O₂
   - 需 **0.01g 精度電子秤**；沒有就用 Campden 錠
 - [ ] **LalBrew Pomona 1 包**(一律單包)
-- [ ] 麥芽(**整公斤,總 4.5kg,無 DME**):**Maris Otter 2kg** + **Munich Light 1kg** + Château Wheat Blanc **1kg** + **燕麥麥芽 1kg 包**(本批用 0.5)
+- [ ] 麥芽(**整公斤,總 4.5kg,無 DME**):**Maris Otter 2kg** + **Munich Light 1kg** + Château Wheat Blanc **1kg** + **壓片燕麥 0.5kg**(賣場燕麥片)
 - [ ] 酒花(**總 230g**,28g 整包):**Citra 3 包** + **Mosaic 2 包** + **Nectaron 2 包(新)** + **Superdelic 2 包(店裡全部・本批不用,#0013 用)** + Amarillo 1 包 ＋ Magnum 6g(庫存)。**Galaxy 不買**
   - **2026-11-05:本批只試 Nectaron 一支新酒花**(2 包取代 Galaxy 2 包)。Nectaron 硫醇前驅物高,配 Pomona 的高生物轉化最對味 → 放旋渦 + DH1。**新酒花一律換在「Galaxy 的那 2 包」位置(旋渦 28 + DH1 28),一批換一支**:#0009 = Galaxy(已釀,基準線)→ **#0012 = Nectaron** → **#0013 = Superdelic**(剛好 2 包)。同位置、同酒譜 → 三支酒花可直接對比。⚠️ #0013 要等 #0012 喝過才定案。兩支都先買(Superdelic 店裡只剩 2,全拿),真空冷凍放一年
   - 缺料替代:Nectaron→Galaxy

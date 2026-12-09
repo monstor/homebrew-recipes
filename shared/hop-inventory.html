@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>酒花庫存清單</title>
+<title>酒花庫存</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body { font-family: 'Noto Sans CJK TC','Noto Sans TC','Microsoft JhengHei',sans-serif; font-size: 13.5px; color: #1f2937; background: #f5f5f0; line-height: 1.65; }
@@ -12,23 +12,13 @@
   h1 { font-size: 25px; font-weight: 800; color: #134e4a; margin-bottom: 6px; }
   .badge { display: inline-block; background: #0f766e; color: #fff; padding: 4px 14px; font-size: 11px; font-weight: bold; letter-spacing: 1.5px; border-radius: 2px; margin-bottom: 8px; }
   .subtitle { font-size: 13px; color: #6b7280; font-style: italic; }
-  h2 { font-size: 17px; font-weight: 800; color: #fff; background: #0f766e; padding: 9px 16px; margin: 24px 0 12px; letter-spacing: 0.5px; }
-  h3 { color: #134e4a; margin: 14px 0 6px; font-size: 15px; font-weight: bold; border-left: 4px solid #0f766e; padding-left: 10px; }
   table { width: 100%; border-collapse: collapse; margin: 4px 0 14px; font-size: 13px; }
   th, td { padding: 8px 11px; text-align: left; border: 1px solid #d1d5db; vertical-align: top; }
   th { background: #0f766e; color: #fff; font-weight: bold; }
   tr:nth-child(even) td { background: #f0fdfa; }
   td.num { text-align: right; font-variant-numeric: tabular-nums; }
   .tblcap { text-align: center; font-size: 12px; color: #6b7280; margin: 16px 0 4px; }
-  .figcap { text-align: center; font-size: 12px; color: #6b7280; margin-top: 6px; }
-  .chart-wrap { text-align: center; margin: 14px 0 0; }
-  .principle { background: #ccfbf1; border-left: 4px solid #0f766e; padding: 11px 15px; margin: 11px 0; font-size: 13px; }
-  .warn { background: #fef3c7; border-left: 4px solid #d97706; padding: 11px 15px; margin: 11px 0; font-size: 12.5px; }
-  .warn b { color: #92400e; }
   .blank { color: #9ca3af; letter-spacing: 1px; }
-  code { background: #ecfdf5; padding: 1px 6px; border-radius: 3px; font-size: 12.5px; }
-  ul { margin: 6px 0 10px 22px; }
-  li { margin-bottom: 4px; }
   .footer { text-align: center; margin-top: 26px; padding-top: 16px; border-top: 2.5px solid #0f766e; color: #6b7280; font-size: 12px; font-style: italic; }
   @media (max-width: 600px) { body { font-size: 12.5px; } .container { padding: 18px 20px; } h1 { font-size: 21px; } }
 </style>
@@ -38,172 +28,36 @@
 
 <div class="header">
   <div class="badge">SHARED · 物料</div>
-  <h1>🌿 酒花庫存清單</h1>
-  <div class="subtitle">全部於 Yakima Valley Hops 購入 · 2026 年收穫 · 建立 2026-12-09</div>
+  <h1>🌿 酒花庫存</h1>
+  <div class="subtitle">Yakima Valley Hops 購入 · 2026 年收穫 · 近期到貨</div>
 </div>
 
-<!-- ══════════ 圖 ══════════ -->
-
-<div class="chart-wrap">
-<svg viewBox="0 0 760 158" role="img" aria-label="固定角色酒花的可用批數" xmlns="http://www.w3.org/2000/svg">
-  <line x1="120" y1="18" x2="120" y2="128" stroke="#d1d5db" stroke-width="1"/>
-  <line x1="252" y1="18" x2="252" y2="128" stroke="#f3f4f6" stroke-width="1"/>
-  <line x1="383" y1="18" x2="383" y2="128" stroke="#f3f4f6" stroke-width="1"/>
-  <line x1="515" y1="18" x2="515" y2="128" stroke="#f3f4f6" stroke-width="1"/>
-  <line x1="647" y1="18" x2="647" y2="128" stroke="#f3f4f6" stroke-width="1"/>
-  <text x="120" y="12" font-size="10.5" fill="#9ca3af" text-anchor="middle">0</text>
-  <text x="252" y="12" font-size="10.5" fill="#9ca3af" text-anchor="middle">4</text>
-  <text x="383" y="12" font-size="10.5" fill="#9ca3af" text-anchor="middle">8</text>
-  <text x="515" y="12" font-size="10.5" fill="#9ca3af" text-anchor="middle">12</text>
-  <text x="647" y="12" font-size="10.5" fill="#9ca3af" text-anchor="middle">16</text>
-
-  <text x="112" y="40" font-size="12.5" fill="#1f2937" text-anchor="end" font-weight="bold">Citra</text>
-  <rect x="120" y="26" width="133" height="26" rx="4" fill="#d97706"/>
-  <text x="263" y="40" font-size="12" fill="#92400e" font-weight="bold">4.0 批 ⚠ 瓶頸</text>
-
-  <text x="112" y="76" font-size="12.5" fill="#1f2937" text-anchor="end" font-weight="bold">Mosaic</text>
-  <rect x="120" y="62" width="178" height="26" rx="4" fill="#0c9183"/>
-  <text x="308" y="76" font-size="12" fill="#374151">5.4 批</text>
-
-  <text x="112" y="112" font-size="12.5" fill="#1f2937" text-anchor="end" font-weight="bold">Amarillo</text>
-  <rect x="120" y="98" width="534" height="26" rx="4" fill="#0c9183"/>
-  <text x="664" y="112" font-size="12" fill="#374151">16.2 批</text>
-
-  <text x="380" y="150" font-size="11" fill="#6b7280" text-anchor="middle">固定角色 —— 每批都要用</text>
-</svg>
-<div class="figcap">[Fig 01 - Citra 是瓶頸,只夠 4 批:它同時出現在旋渦、第一段乾投、第二段乾投三個位置,每批吃掉 112 g。Amarillo 只在第二段乾投用 28 g,所以同樣一磅撐 16 批]</div>
-</div>
-
-<div class="chart-wrap">
-<svg viewBox="0 0 760 194" role="img" aria-label="槓位輪替酒花的可用輪次" xmlns="http://www.w3.org/2000/svg">
-  <line x1="120" y1="18" x2="120" y2="164" stroke="#d1d5db" stroke-width="1"/>
-  <line x1="252" y1="18" x2="252" y2="164" stroke="#f3f4f6" stroke-width="1"/>
-  <line x1="383" y1="18" x2="383" y2="164" stroke="#f3f4f6" stroke-width="1"/>
-  <line x1="515" y1="18" x2="515" y2="164" stroke="#f3f4f6" stroke-width="1"/>
-  <line x1="647" y1="18" x2="647" y2="164" stroke="#f3f4f6" stroke-width="1"/>
-  <text x="120" y="12" font-size="10.5" fill="#9ca3af" text-anchor="middle">0</text>
-  <text x="252" y="12" font-size="10.5" fill="#9ca3af" text-anchor="middle">4</text>
-  <text x="383" y="12" font-size="10.5" fill="#9ca3af" text-anchor="middle">8</text>
-  <text x="515" y="12" font-size="10.5" fill="#9ca3af" text-anchor="middle">12</text>
-  <text x="647" y="12" font-size="10.5" fill="#9ca3af" text-anchor="middle">16</text>
-
-  <text x="112" y="40" font-size="12.5" fill="#1f2937" text-anchor="end" font-weight="bold">Galaxy</text>
-  <rect x="120" y="26" width="67" height="26" rx="4" fill="#d97706"/>
-  <text x="197" y="40" font-size="12" fill="#92400e" font-weight="bold">2.0 輪 ⚠ 只有 4 oz</text>
-
-  <text x="112" y="76" font-size="12.5" fill="#1f2937" text-anchor="end" font-weight="bold">Superdelic</text>
-  <rect x="120" y="62" width="267" height="26" rx="4" fill="#0c9183"/>
-  <text x="397" y="76" font-size="12" fill="#374151">8.1 輪(現役)</text>
-
-  <text x="112" y="112" font-size="12.5" fill="#1f2937" text-anchor="end" font-weight="bold">Nectaron</text>
-  <rect x="120" y="98" width="267" height="26" rx="4" fill="#0c9183"/>
-  <text x="397" y="112" font-size="12" fill="#374151">8.1 輪</text>
-
-  <text x="112" y="148" font-size="12.5" fill="#1f2937" text-anchor="end" font-weight="bold">Riwaka</text>
-  <rect x="120" y="134" width="267" height="26" rx="4" fill="#0c9183"/>
-  <text x="397" y="148" font-size="12" fill="#374151">8.1 輪</text>
-
-  <text x="380" y="186" font-size="11" fill="#6b7280" text-anchor="middle">槓位輪替 —— 一批只上一支,每次 56 g</text>
-</svg>
-<div class="figcap">[Fig 02 - 兩張圖共用刻度,因為單位相同(還能用幾次)。但來的頻率不同:槓位一批只上一支,三支輪著用,所以「8.1 輪」約等於 24 批的日子。Galaxy 的 2 輪最該補 —— 它是 #0009 的跨批比較基準,用完就沒有尺了]</div>
-</div>
-
-<!-- ══════════ 表 ══════════ -->
-
-<h2>庫存明細</h2>
-
-<div class="tblcap">Table 1 – 酒花庫存與可用批數(每批用量取自 orange-glow/brew-sheet.html v2.8)</div>
+<div class="tblcap">Table 1 – 酒花庫存(2026-12-09)</div>
 <table>
   <tr>
     <th>品種</th><th>收穫年</th><th>重量</th><th>28 g 包數</th>
-    <th>角色</th><th>每批用量</th><th>夠幾批／輪</th><th>alpha 酸 %</th>
+    <th>alpha 酸 %</th><th>開封日</th><th>存放位置</th><th>備註</th>
   </tr>
-  <tr><td><b>Citra</b></td><td>2026</td><td class="num">453.6 g<br>(16 oz)</td><td class="num">16.2</td>
-      <td>固定<br>旋渦 56 + 乾投一 28 + 乾投二 28</td><td class="num">112 g</td>
-      <td class="num"><b style="color:#92400e">4.0 ⚠</b></td><td class="blank">___</td></tr>
-  <tr><td><b>Mosaic</b></td><td>2026</td><td class="num">453.6 g<br>(16 oz)</td><td class="num">16.2</td>
-      <td>固定<br>旋渦 28 + 乾投二 56</td><td class="num">84 g</td>
-      <td class="num">5.4</td><td class="blank">___</td></tr>
-  <tr><td><b>Amarillo</b></td><td>2026</td><td class="num">453.6 g<br>(16 oz)</td><td class="num">16.2</td>
-      <td>固定<br>乾投二 28</td><td class="num">28 g</td>
-      <td class="num">16.2</td><td class="blank">___</td></tr>
-  <tr><td><b>Superdelic</b></td><td>2026</td><td class="num">453.6 g<br>(16 oz)</td><td class="num">16.2</td>
-      <td>槓位・<b>現役</b>(#0013)<br>旋渦 28 + 乾投一 28</td><td class="num">56 g</td>
-      <td class="num">8.1</td><td class="blank">___</td></tr>
-  <tr><td><b>Nectaron</b></td><td>2026</td><td class="num">453.6 g<br>(16 oz)</td><td class="num">16.2</td>
-      <td>槓位・排隊(#0012 用過)</td><td class="num">56 g</td>
-      <td class="num">8.1</td><td class="blank">___</td></tr>
-  <tr><td><b>Riwaka</b></td><td>2026</td><td class="num">453.6 g<br>(16 oz)</td><td class="num">16.2</td>
-      <td>槓位・排隊(<b>尚未用過</b>)</td><td class="num">56 g</td>
-      <td class="num">8.1</td><td class="blank">___</td></tr>
-  <tr><td><b>Galaxy</b></td><td>2026</td><td class="num">113.4 g<br>(4 oz)</td><td class="num">4.05</td>
-      <td>槓位・<b>基準</b>(#0009)</td><td class="num">56 g</td>
-      <td class="num"><b style="color:#92400e">2.0 ⚠</b></td><td class="blank">___</td></tr>
+  <tr><td><b>Citra</b></td><td>2026</td><td class="num">16 oz / 453.6 g</td><td class="num">16.2</td>
+      <td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td></td></tr>
+  <tr><td><b>Mosaic</b></td><td>2026</td><td class="num">16 oz / 453.6 g</td><td class="num">16.2</td>
+      <td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td></td></tr>
+  <tr><td><b>Amarillo</b></td><td>2026</td><td class="num">16 oz / 453.6 g</td><td class="num">16.2</td>
+      <td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td></td></tr>
+  <tr><td><b>Superdelic</b></td><td>2026</td><td class="num">16 oz / 453.6 g</td><td class="num">16.2</td>
+      <td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td>#0013 用過</td></tr>
+  <tr><td><b>Nectaron</b></td><td>2026</td><td class="num">16 oz / 453.6 g</td><td class="num">16.2</td>
+      <td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td>#0012 用過</td></tr>
+  <tr><td><b>Riwaka</b></td><td>2026</td><td class="num">16 oz / 453.6 g</td><td class="num">16.2</td>
+      <td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td>尚未用過</td></tr>
+  <tr><td><b>Galaxy</b></td><td>2026</td><td class="num">4 oz / 113.4 g</td><td class="num">4.05</td>
+      <td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td>#0009 用過</td></tr>
   <tr><td><b>Magnum</b></td><td class="blank">___</td><td class="blank">___ 待秤</td><td class="blank">___</td>
-      <td>苦花・60 min・濾袋懸空</td><td class="num">8 g</td>
-      <td class="blank">___</td><td class="blank">___</td></tr>
+      <td class="blank">___</td><td class="blank">___</td><td class="blank">___</td><td>苦花・清單未列</td></tr>
 </table>
-
-<div class="warn">
-<b>⚠️ 兩格是推算不是實測,不要當數字用。</b>
-<b>重量</b>欄是按 16 oz = 453.6 g、4 oz = 113.4 g 換算的<b>標示值</b>,不是秤出來的;
-YVH 的袋子通常會多給一點。<b>Magnum</b> 整列空白 —— 配方寫它是「庫存」但你的清單裡沒有,
-<b>要秤過才知道還剩多少</b>,而它是每批都要的苦花,斷了就不能釀。
-</div>
-
-<div class="tblcap">Table 2 – 一批 orange-glow v2.8 的酒花總帳(入桶 12.6 L)</div>
-<table>
-  <tr><th>位置</th><th>時機</th><th>品種與克數</th><th>小計</th><th>濃度</th></tr>
-  <tr><td>苦花</td><td>60 min・濾袋懸空</td><td>Magnum 8</td><td class="num">8 g</td><td class="num">0.60 g/L</td></tr>
-  <tr><td>旋渦</td><td>78°C・20-30 min・濾袋綁緊</td><td>Citra 56 + Mosaic 28 + Superdelic 28</td><td class="num">112 g</td><td class="num">8.9 g/L</td></tr>
-  <tr><td>乾投一</td><td>比重降一半・濾袋</td><td>Superdelic 28 + Citra 28</td><td class="num">56 g</td><td class="num">4.4 g/L</td></tr>
-  <tr><td>乾投二</td><td>綠燈後・散投不裝袋</td><td>Mosaic 56 + Amarillo 28 + Citra 28</td><td class="num">112 g</td><td class="num">8.9 g/L</td></tr>
-  <tr><td colspan="3"><b>合計</b></td><td class="num"><b>288 g</b></td><td class="num"><b>22.9 g/L</b></td></tr>
-</table>
-
-<!-- ══════════ 文字 ══════════ -->
-
-<h2>要注意的三件事</h2>
-
-<h3>1. 還沒開封就不要開 —— 直接進冷凍</h3>
-<div class="principle">
-YVH 出貨就是<b>真空鋁箔</b>,那已經是最好的保存狀態 —— <b>比你自己分裝還好</b>,因為它是抽真空的,
-殘氧比吹掃低。所以<b>沒開的袋子不要為了分裝而打開</b>,整袋丟冷凍庫 −18°C 就對了。
-<b>分裝只在「開了一袋」的時候做</b>:開封當天就把剩下的全部秤成 28 g 一包、CO₂ 吹掃、壓平封好、回冷凍。
-</div>
-
-<h3>2. Citra 是瓶頸,只夠 4 批</h3>
-<p>
-Citra 在<b>旋渦、乾投一、乾投二三個位置都有</b>,每批 112 g —— 是全配方用量最大的一支。
-同樣一磅,Amarillo 只在乾投二用 28 g,撐 16 批。
-<b>所以下次補貨不是「每支都補」,是先補 Citra,其次 Mosaic。</b>
-</p>
-
-<h3>3. Galaxy 只有 4 oz,而它是比較的尺</h3>
-<p>
-Galaxy 是 #0009 的基準批用的那支,跨批比香氣都是拿它當參考點。113 g 只夠<b>兩個槓位輪次</b>,
-用完之後就沒有尺可以回頭校。
-</p>
-<div class="warn">
-<b>⚠️ 而且槓位本身有個已知的設計問題還沒解。</b>槓位是用<b>克數</b>定義的(旋渦 28 + 乾投一 28),
-不是 g/L —— 所以批量一變,濃度就變,跨批比較就斷了。
-<b>#0013 的 Superdelic 只拿到 #0012 的 Nectaron 的 61% 濃度</b>(1.87 vs 3.31 g/L,見
-<code>orange-glow/v2.8-consolidated.html</code>),所以「#0013 香氣比較沒有」有一半是劑量,
-不是品種差。<b>這條要先決定(克數還是 g/L),否則 Galaxy 補了也還是量不準。</b>
-</div>
-
-<h2>待補的欄位</h2>
-<ul>
-  <li><b>alpha 酸 %</b> —— 每一批(lot)都不一樣,<b>抄袋子上印的那個值</b>,不要抄網站或憑記憶。苦度算得準不準全看這格。</li>
-  <li><b>Magnum 剩量</b> —— 秤一下。它是每批都要的苦花。</li>
-  <li><b>實秤重量</b> —— 表裡的 453.6 g 是標示換算值。</li>
-  <li><b>開封日</b> —— 開一袋就記一次,開封日才是香氣開始倒數的起點;收穫年只決定起跑點。</li>
-  <li><b>存放位置</b> —— 冷凍庫哪一層／哪個箱子。</li>
-</ul>
 
 <div class="footer">
-全部於 Yakima Valley Hops 購入,2026 年收穫,近期到貨 · 總計 2835 g(100 oz)<br>
-每批用量取自 orange-glow/brew-sheet.html(v2.8),不是估的 · 建立 2026-12-09
+重量是 16 oz = 453.6 g / 4 oz = 113.4 g 的標示換算值,不是實秤 · 總計 2835 g
 </div>
 
 </div>

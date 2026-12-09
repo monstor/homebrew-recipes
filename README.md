@@ -13,30 +13,42 @@ homebrew-recipes/
 │   ├── v2-neipa-evolution.html        # NEIPA 進化版(評估後未採用)
 │   ├── v3-zero-cost.html              # 零成本優化路線
 │   ├── v3.1-sop-hardening.html        # SOP 強化版
-│   ├── v4-whirlpool-aroma.html        # 熱端香氣強化版(★ 目前最新,完整版)
-│   └── brew-sheet.html                # 精簡列印版(實釀用,永遠對應最新版)
-├── orange-glow/                       # Orange Glow · DDH NEIPA
+│   ├── v4-whirlpool-aroma.html        # 熱端香氣強化版(完整版)
+│   └── brew-sheet.html                # 精簡列印版(實釀用,★ 目前 v4.4)
+├── orange-glow/                       # Orange Glow · Clean NEIPA
 │   ├── README.md
 │   ├── v1-original.html               # 原始酒譜
 │   ├── v2-lessons-learned.html        # 整合妃子起笑教訓
 │   ├── v2.1-starter-fix-aldc.html     # Starter 修正 + ALDC 整合
 │   ├── v2.2-whirlpool-fermaid.html    # 旋渦降溫 + Fermaid-O 為主
 │   ├── v2.3-dme.html                  # DME 取代葡萄糖 + 燕麥減量
-│   ├── v2.4-golden-promise.html       # Golden Promise 基麥 + LalBrew Pomona 酵母(★ 目前最新,完整版)
-│   └── brew-sheet.html                # 精簡列印版(實釀用,永遠對應最新版)
+│   ├── v2.4-golden-promise.html       # Golden Promise 基麥 + LalBrew Pomona
+│   ├── v2.5-clean-neipa.html          # 轉向 Clean NEIPA(#0009)
+│   ├── v2.6-consolidated.html         # #0012 用(首試 Nectaron)
+│   ├── v2.7-consolidated.html         # 設計整合
+│   ├── v2.8-consolidated.html         # 放大到成品 10 L(#0013 用,首試 Superdelic)
+│   └── brew-sheet.html                # 精簡列印版(實釀用,★ 目前 v2.9 — 酒花改 Riwaka)
 ├── strange-haze/                      # Strange Haze · Imperial Milkshake IPA
 │   ├── README.md
 │   ├── label.png                      # 酒標圖(藍莓星雲)
 │   ├── v0-mango-passion-draft.html    # 芒果百香草稿(未採用)
-│   ├── v1-blueberry-vanilla.html      # 藍莓香草版(★ 目前最新,完整版)
-│   └── brew-sheet.html                # 精簡列印版(實釀用)
+│   ├── v1-blueberry-vanilla.html      # 藍莓香草版(#0010 用)
+│   ├── v2-blueberry-vanilla-oatmilk.html  # 燕麥奶方向(⚠️ brew sheet 未採用,見下)
+│   └── brew-sheet.html                # 精簡列印版(實釀用,★ 目前 v1.1)
 ├── milkshake-ipa/                     # Milkshake IPA · 低殘糖版
-├── superdelic-solo/                   # Superdelic Solo · 單一酒花 NEIPA(新)
 │   ├── README.md
-│   ├── v1-low-residual-sugar.html     # 低殘糖芒果百香(★ 目前最新,完整版)
-│   └── brew-sheet.html                # 精簡列印版(實釀用)
-├── shared/                            # 跨酒譜共通 SOP
-│   └── filtering-trub-sop.html        # 完整濾渣流程(hot/cold side)
+│   ├── v1-low-residual-sugar.html     # 低殘糖芒果百香(完整版)
+│   └── brew-sheet.html                # 精簡列印版(實釀用,★ 目前 v1)
+├── superdelic-solo/                   # Superdelic Solo(⏸️ 2026-11-05 取消排程)
+│   ├── README.md                      # 取消原因寫在檔頭
+│   └── brew-sheet.html
+├── shared/                            # 跨酒譜共通 SOP 與物料
+│   ├── signature-process.html         # 獨門製程
+│   ├── equipment-reference.html       # 器材規格與皮重
+│   ├── filtering-trub-sop.html        # 完整濾渣流程(hot/cold side)
+│   ├── antioxidant-packaging-sop.html # 封裝抗氧化
+│   ├── ispindel-build.html            # iSpindel 浮動比重計製作
+│   └── hop-inventory.html             # 酒花庫存
 ├── tommy_home_brewing.ods             # 釀造紀錄(單一事實來源,LibreOffice 編輯)
 ├── brew-log/                          # ↑ 產生的可讀版:index + 每批一頁 + 比重曲線
 └── tools/build_brewlog.py             # 產生 brew-log/ 的腳本(改完 .ods 重跑)
@@ -46,11 +58,14 @@ homebrew-recipes/
 
 | 酒名 | 風格 | OG | ABV | 當前版本 |
 |---|---|---|---|---|
-| [妃子起笑](./crazy-concubine/) | Hazy Pale Ale | 1.052 | 4.8-5.2% | v4 |
-| [Orange Glow](./orange-glow/) | DDH NEIPA | 1.075-1.078 | 7.7-8.1% | v2.4 |
-| [Strange Haze](./strange-haze/) | Imperial Milkshake IPA | 1.072-1.076 | 7.5-8%（標 9%） | v1 |
-| [Milkshake IPA](./milkshake-ipa/) | Milkshake IPA（低殘糖） | 1.058-1.062 | 5.5-6% | v1 |
-| [Superdelic Solo](./superdelic-solo/) | 單一酒花 NEIPA（Superdelic × Pomona） | 1.058-1.062 | 6.1-6.5% | v1 |
+| [妃子起笑](./crazy-concubine/) | Hazy Pale Ale | 1.052 | 4.2-4.5% | **v4.4** |
+| [Orange Glow](./orange-glow/) | Clean NEIPA | 1.064-1.068 | 6.6-7.5% | **v2.9** |
+| [Strange Haze](./strange-haze/) | Imperial Milkshake IPA | 1.069-1.073 | 6.5-7%（標 9%） | **v1.1** |
+| [Milkshake IPA](./milkshake-ipa/) | Milkshake IPA（低殘糖） | 1.060-1.064 | 5.8-6.3% | **v1** |
+| ~~[Superdelic Solo](./superdelic-solo/)~~ | 單一酒花 NEIPA | 1.058-1.062 | 6.1-6.5% | v1 ⏸️ **取消** |
+
+> 數字一律取自各支的 `brew-sheet.html`（實釀用的那一份）。版號只記在 brew sheet 的頁首，檔名不帶版號。
+> ⚠️ `strange-haze/v2-blueberry-vanilla-oatmilk.html` 存在，但 brew sheet 的內容是 v1.1 —— v2 是否採用未定案。
 
 ## 📓 釀造紀錄(Brew Log)
 

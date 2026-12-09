@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orange Glow · Riwaka 酒花方案</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Noto Sans CJK TC','Noto Sans TC','Microsoft JhengHei',sans-serif; font-size: 11px; color: #111; background: #eee; line-height: 1.35; }
+  .sheet { max-width: 760px; margin: 0 auto; background: #fff; padding: 14px 18px; }
+  .top { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #D35400; padding-bottom: 5px; margin-bottom: 8px; }
+  .top h1 { font-size: 16px; color: #D35400; }
+  .top .stats { font-size: 10.5px; color: #333; }
+  h2 { font-size: 11.5px; font-weight: 800; color: #fff; background: #E67E22; padding: 2px 7px; margin: 10px 0 4px; }
+  table { width: 100%; border-collapse: collapse; margin: 2px 0 6px; }
+  th, td { border: 1px solid #bbb; padding: 3px 6px; text-align: left; vertical-align: top; font-size: 10px; }
+  th { background: #E67E22; color: #fff; font-weight: bold; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.tot td { background: #FDF2E9; font-weight: bold; }
+  .hl { background: #fff3c4; padding: 0 2px; font-weight: bold; }
+  .red { color: #c0392b; font-weight: bold; }
+  .note { font-size: 9.5px; color: #555; margin: 4px 0; }
+  .tblcap { text-align: center; font-size: 10px; color: #777; margin: 8px 0 3px; }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<div class="top">
+  <h1>🍊 Orange Glow · Riwaka 酒花方案</h1>
+  <div class="stats">乾投 <b>13.3 g/L</b> · 酒花總 <b>288 g</b> · 入桶 <b>12.6 L</b> · 2026-12-09</div>
+</div>
+
+<p class="note">
+<span class="red">★ 骨架不動 —— 照 <code>orange-glow/brew-sheet.html</code> 走,只有酒花換成下表。</span>
+麥芽 6.0 kg、Pomona 1 包 + 純氧、糖化 68°C、CaCl₂ 4.6 g、入桶 12.6 L 全部不變。
+只有一個變數動,所以還能跟 #0012 / #0013 比。
+</p>
+
+<h2>🌿 酒花</h2>
+<div class="tblcap">Table 1 – Riwaka 方案(取代 brew sheet 的酒花表,其餘照原表)</div>
+<table>
+  <tr><th>位置</th><th>時機</th><th>品種與克數</th><th>小計</th><th>濃度</th></tr>
+  <tr><td>苦花</td><td>60 min・濾袋懸空</td><td>Magnum 8</td><td class="num">8 g</td><td class="num">0.60 g/L</td></tr>
+  <tr><td>旋渦</td><td>78°C・20-30 min・濾袋綁緊</td><td><b>Riwaka 56</b> + Citra 56</td><td class="num">112 g</td><td class="num">8.9 g/L</td></tr>
+  <tr><td>DH1</td><td>SG 降一半・濾袋</td><td><b>Riwaka 56</b>(獨佔)</td><td class="num">56 g</td><td class="num">4.4 g/L</td></tr>
+  <tr><td>DH2</td><td>綠燈後・散投不裝袋</td><td><b>Riwaka 56</b> + Citra 56</td><td class="num">112 g</td><td class="num">8.9 g/L</td></tr>
+  <tr class="tot"><td colspan="3">合計</td><td class="num">288 g</td><td class="num">22.9 g/L</td></tr>
+</table>
+
+<div class="tblcap">Table 2 – 用量與庫存</div>
+<table>
+  <tr><th>品種</th><th>這批用量</th><th>包數</th><th>庫存</th><th>用後剩</th><th>要買</th></tr>
+  <tr><td><b>Riwaka</b></td><td class="num">168 g</td><td class="num">6</td><td class="num">453.6 g</td><td class="num">285.6 g</td><td class="num">0</td></tr>
+  <tr><td><b>Citra</b></td><td class="num">112 g</td><td class="num">4</td><td class="num">453.6 g</td><td class="num">341.6 g</td><td class="num">0</td></tr>
+  <tr><td><b>Magnum</b></td><td class="num">8 g</td><td>庫存</td><td>___ 待秤</td><td>___</td><td class="num">0</td></tr>
+</table>
+<p class="note">Riwaka : Citra = <b>3 : 2</b>。乾投總量 13.3 g/L 與 v2.8 相同。</p>
+
+<h2>⚠️ 止損點</h2>
+<table>
+  <tr><th>項目</th><th>數字</th></tr>
+  <tr><td>乾投總量上限</td><td><span class="hl">13.3 g/L</span> —— #0013 用 13.4 無 hop burn;#0012 的 16.6 已越門檻</td></tr>
+  <tr><td>Riwaka 單獨乾投濃度</td><td><span class="hl">8.9 g/L</span>(DH1 56 + DH2 56 ÷ 12.6 L)。<span class="red">比本專案任何單一品種都高</span></td></tr>
+  <tr><td>若喝起來衝、刮喉</td><td>下批把 <b>DH2 的 Riwaka 56 g 換成 Citra</b> → Riwaka 降到 4.4 g/L</td></tr>
+  <tr><td>入桶量不是 12.6 L</td><td>照 brew sheet 的<b>乾投量查表</b>,不要在現場乘除</td></tr>
+  <tr><td>Magnum</td><td><span class="red">下鍋前先秤庫存</span>,並照包裝 α% 重算 8 g 這個數字</td></tr>
+</table>
+
+<p class="note">
+★ 論壇常見一句「Riwaka 很兇,不要下太多」,<b>但該說法沒有附劑量</b>,所以本方案沒有據此調整數字 ——
+改成一條止損點(上一列)由實喝決定。<br>
+★ Nelson Sauvin <b>不列入</b>:最有名的 Riwaka 酒(Hill Farmstead、Ever Grain、Two Chefs)都是單一酒花,
+它不需要副手;而且庫存裡沒有,買了也會變成一批動兩個變數。
+</p>
+
+</div>
+</body>
+</html>

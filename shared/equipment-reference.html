@@ -60,6 +60,10 @@
   .draft b { color: #92400e; }
   code { background: #ecfdf5; padding: 1px 6px; border-radius: 3px; font-size: 12.5px; }
 
+  figure { margin: 12px 0; text-align: center; }
+  figure img { width: 100%; max-width: 420px; height: auto; }
+  figcaption { font-size: 12.5px; color: #4b5563; margin-top: 6px; }
+
   .footer {
     text-align: center; margin-top: 26px; padding-top: 16px;
     border-top: 2.5px solid #0f766e; color: #6b7280; font-size: 12px; font-style: italic;
@@ -101,6 +105,31 @@
   <tr><th>器材</th><th>規格</th><th>用途 / 注意</th></tr>
   <tr><td><b>Inkbird IHT-1P</b>(2026-08 #0010 起)</td><td>即時讀取(2-3s)、±0.5°C、防水、充電</td><td>糖化 67-68°C、旋渦 75-78°C、投酵母 18°C 都靠它。<b>偶爾用冰水(0°C)/滾水(~100°C)驗一下</b>;量糖化醪要插到中段、避開鍋壁與加熱面</td></tr>
 </table>
+
+<h2>🌀 盤管冷卻攪拌器(自製原型)</h2>
+<figure>
+  <img src="wort-chiller-stirrer.jpg" alt="減速馬達架在木橫桿上,攪拌軸伸進鍋中冷卻盤管的中央">
+  <figcaption>[Fig 01 - 槳要落在盤管正中央,把中間的熱麥汁往盤管推;橫桿兩端用搭扣扣住鍋緣,控制板要離開鍋邊]</figcaption>
+</figure>
+<figure>
+  <img src="wort-chiller-paddle-drawing.webp" alt="攪拌槳製作圖:直徑 8 mm 圓棒焊在 100 × 100 mm 開孔板上,全長 260 mm" style="max-width:760px">
+  <figcaption>[Fig 02 - 攪拌槳全長 260 mm、板寬 100 mm:裝之前先核對鍋深與盤管內徑,槳不能碰到鍋底或盤管]</figcaption>
+</figure>
+<table>
+  <tr><th width="26%">項目</th><th width="30%">數據</th><th>備註</th></tr>
+  <tr><td><b>狀態</b></td><td><b>原型,可運轉</b>(2026-12-26)</td><td>熱麥汁降溫數據待補</td></tr>
+  <tr><td><b>用途</b></td><td>煮沸後盤管冷卻</td><td>取代「邊通冷水邊手攪」</td></tr>
+  <tr><td><b>材質</b></td><td><b>全 304 不鏽鋼</b></td><td>橫桿為木頭,不接觸麥汁</td></tr>
+  <tr><td><b>攪拌槳</b>(自製,製作圖尺寸)</td><td>板 <b>100 × 100 × 2 mm</b>,6 孔直徑 15 mm<br>桿 <b>直徑 8 mm</b>、長 250 mm;<b>全長 260 mm</b></td><td>氬焊、焊道磨平拋光。桿 8 mm 接馬達軸 6 mm,聯軸器要用 <b>6 轉 8 mm</b>。離鍋底間隙待量</td></tr>
+  <tr><td><b>馬達</b></td><td><b>JGB37-545 減速馬達,DC 12V</b><br>額定空載 <b>110 RPM</b>(轉速上限)</td><td><b>只接 12V</b>。商品圖標的 24V / 7 RPM 是別的版本。帶槳下水會比空載慢,實際轉速待量</td></tr>
+  <tr><td><b>馬達尺寸</b>(商品圖,非實測)</td><td>全長 104 mm、齒輪箱外徑 37 mm<br>出軸 <b>直徑 6 mm D 型</b>(削平處 5.5 mm)、長 15 mm</td><td>出軸偏離馬達中心 <b>7 mm</b>,對準盤管中央時以出軸為準;固定孔 6 個,孔位圓直徑 31 mm</td></tr>
+  <tr><td><b>降溫速度</b></td><td>待測</td><td>手攪 / 自動各一次:同水量、同起始溫度、同冷卻水流量與水溫,每 2 分鐘記一次,比較降到 20°C 的時間</td></tr>
+</table>
+<div class="draft"><b>使用前注意(建議,尚未實測):</b><br>
+<b>殺菌:</b>槳與軸最後 15 分鐘跟盤管一起煮;馬達等關火後再裝,避開滾沸蒸氣。<br>
+<b>轉速:</b>從約 60 RPM 往上調,最高 110;液面有流動即可,不要捲出吸氣的漩渦。<br>
+<b>停機:</b>降到 18-20°C 就停機取出,再靜置讓 trub 沉澱。<br>
+<b>防水:</b>控制板移離鍋邊、裝防水盒,電線留滴水彎;木橫桿底面要擋蒸氣,避免冷凝水滴回麥汁。</div>
 
 <h2>🌊 發酵控溫(浸泡式水冷)</h2>
 <div class="principle"><b>發酵中的酒比水溫高</b>:酵母發熱,高峰期(投後 0-48h)桶心比水高 <b>1-2°C</b>(純氧直投、Pomona 等快酵母取上緣)。水冷耦合已是家釀最佳,只需修正設定值:<b>高峰期水設「目標酒溫 −1.5°C」,高峰後 −0.5°C,發酵停後照設。</b></div>
